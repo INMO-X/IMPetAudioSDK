@@ -29,14 +29,15 @@ Pod::Spec.new do |s|
 
   s.frameworks = 'Foundation', 'Accelerate'
 
-  # IMPetAudioSDKResources 与 SDK 内查找名绑定，不能改名。
+  # 名字必须是 IMPetAudioSDK，与 SDKResources.bundle() 的查找一致。
+  # 静态库不会进 App，隐私清单和模型都要放在这个 resource bundle 里。
   s.resource_bundles = {
-    'IMPetAudioSDKResources' => [
+    'IMPetAudioSDK' => [
       'Resources/yamnet.tflite',
       'Resources/yamnet_label_list.txt',
-      'Resources/default_pet_audio_config.json'
+      'Resources/default_pet_audio_config.json',
+      'Resources/PrivacyInfo/IMPetAudioSDK/PrivacyInfo.xcprivacy'
     ],
-    'IMPetAudioSDK' => ['Resources/PrivacyInfo/IMPetAudioSDK/PrivacyInfo.xcprivacy'],
     'TensorFlowLite' => ['Resources/PrivacyInfo/TensorFlowLite/PrivacyInfo.xcprivacy']
   }
 

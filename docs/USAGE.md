@@ -20,7 +20,7 @@ pod 会带上：
 | `IMPetAudioSDK.xcframework` | SDK 本体（静态） |
 | `TensorFlowLite.xcframework` | TensorFlow Lite Swift 接口（静态，Apache-2.0），模块名 `TensorFlowLite` |
 | `TensorFlowLiteC` 2.17.0 | 依赖 pod，从 Google CDN 下载的 C 推理库 |
-| `IMPetAudioSDKResources.bundle` | `yamnet.tflite`（约 4.1 MB）、标签表、默认配置 |
+| `IMPetAudioSDK.bundle` | `yamnet.tflite`（约 4.1 MB）、标签表、默认配置、PrivacyInfo.xcprivacy |
 
 不要再单独引入官方 `TensorFlowLiteSwift` pod：它也提供 `TensorFlowLite` 模块，会和 SDK 自带的重复。
 
