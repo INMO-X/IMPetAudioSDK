@@ -1,6 +1,6 @@
 # IMPetAudioSDK Example
 
-可运行 Demo，依赖公开仓 tag `0.1.2` 的 IMPetAudioSDK 静态库（自带 TensorFlowLite.xcframework，依赖 TensorFlowLiteC 2.17.0）。
+可运行 Demo，依赖公开仓 tag `0.1.5` 的 IMPetAudioSDK 静态库（自带 TensorFlowLite.xcframework，依赖 TensorFlowLiteC 2.17.0）。
 
 ```bash
 cd Example

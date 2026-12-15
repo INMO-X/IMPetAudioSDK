@@ -5,7 +5,7 @@
 #
 Pod::Spec.new do |s|
   s.name             = 'IMPetAudioSDK'
-  s.version          = '0.1.2'
+  s.version          = '0.1.5'
   s.summary          = 'INMO X pet sound recognition SDK, offline YAMNet (static XCFramework)'
   s.description      = <<-DESC
   INMO X 宠物声音识别 / 猫狗叫声语义翻译 SDK 静态二进制：纯离线，内置 YAMNet（tflite）做猫狗叫声检测，

@@ -3,7 +3,7 @@ use_frameworks! :linkage => :static
 
 target 'IMPetAudioSDK_Example' do
   # pod 'IMPetAudioSDK', :path => '../'
-  pod 'IMPetAudioSDK', :git => 'https://github.com/INMO-X/IMPetAudioSDK.git', :tag => '0.1.2'
+  pod 'IMPetAudioSDK', :git => 'https://github.com/INMO-X/IMPetAudioSDK.git', :tag => '0.1.5'
 end
 
 post_install do |installer|

@@ -10839,1001 +10839,1001 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Classification.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Classification.swift",
       "kind": "Array",
       "offset": 273,
       "length": 44,
       "value": "[\"Cat\", \"Purr\", \"Meow\", \"Hiss\", \"Caterwaul\"]"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Classification.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Classification.swift",
       "kind": "Array",
       "offset": 358,
       "length": 70,
       "value": "[\"Dog\", \"Bark\", \"Yip\", \"Howl\", \"Bow-wow\", \"Growling\", \"Whimper (dog)\"]"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Classification.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Classification.swift",
       "kind": "StringLiteral",
       "offset": 3408,
       "length": 9,
       "value": "\"UNKNOWN\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Classification.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Classification.swift",
       "kind": "IntegerLiteral",
       "offset": 6753,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Classification.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Classification.swift",
       "kind": "IntegerLiteral",
       "offset": 6855,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Configuration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Configuration.swift",
       "kind": "StringLiteral",
       "offset": 85,
       "length": 8,
       "value": "\"yamnet\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Configuration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Configuration.swift",
       "kind": "StringLiteral",
       "offset": 126,
       "length": 8,
       "value": "\"tflite\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Configuration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Configuration.swift",
       "kind": "StringLiteral",
       "offset": 164,
       "length": 19,
       "value": "\"yamnet_label_list\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Configuration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Configuration.swift",
       "kind": "StringLiteral",
       "offset": 220,
       "length": 26,
       "value": "\"default_pet_audio_config\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Configuration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Configuration.swift",
       "kind": "StringLiteral",
       "offset": 272,
       "length": 8,
       "value": "\"yamnet\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Configuration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Configuration.swift",
       "kind": "StringLiteral",
       "offset": 310,
       "length": 66,
       "value": "\"4d8b4a53282dc83ef04e3e7dbc4fbc98082e34e44ed798e16c3a0cdd4c584faf\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Configuration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Configuration.swift",
       "kind": "StringLiteral",
       "offset": 407,
       "length": 30,
       "value": "\"yamnet@sha256:\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Configuration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Configuration.swift",
       "kind": "StringLiteral",
       "offset": 436,
       "length": 1,
       "value": "\"\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Configuration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Configuration.swift",
       "kind": "IntegerLiteral",
       "offset": 475,
       "length": 3,
       "value": "521"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Configuration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Configuration.swift",
       "kind": "IntegerLiteral",
       "offset": 518,
       "length": 3,
       "value": "975"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Configuration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Configuration.swift",
       "kind": "IntegerLiteral",
       "offset": 4278,
       "length": 3,
       "value": "256"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Configuration.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/Configuration.swift",
       "kind": "IntegerLiteral",
       "offset": 4284,
       "length": 4,
       "value": "1024"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
       "kind": "IntegerLiteral",
       "offset": 104,
       "length": 3,
       "value": "400"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
       "kind": "IntegerLiteral",
       "offset": 142,
       "length": 3,
       "value": "160"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
       "kind": "IntegerLiteral",
       "offset": 198,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
       "kind": "IntegerLiteral",
       "offset": 202,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
       "kind": "FloatLiteral",
       "offset": 237,
       "length": 5,
       "value": "1e-10"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
       "kind": "IntegerLiteral",
       "offset": 4633,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
       "kind": "IntegerLiteral",
       "offset": 4652,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
       "kind": "IntegerLiteral",
       "offset": 8678,
       "length": 5,
       "value": "8192"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
       "kind": "IntegerLiteral",
       "offset": 8685,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
       "kind": "IntegerLiteral",
       "offset": 8716,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
       "kind": "IntegerLiteral",
       "offset": 8761,
       "length": 2,
       "value": "32"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
       "kind": "IntegerLiteral",
       "offset": 8778,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
       "kind": "IntegerLiteral",
       "offset": 8807,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
       "kind": "IntegerLiteral",
       "offset": 8835,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
       "kind": "IntegerLiteral",
       "offset": 8860,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
       "kind": "FloatLiteral",
       "offset": 8875,
       "length": 3,
       "value": "0.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
       "kind": "IntegerLiteral",
       "offset": 8898,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
       "kind": "IntegerLiteral",
       "offset": 8910,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
       "kind": "FloatLiteral",
       "offset": 8938,
       "length": 3,
       "value": "0.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
       "kind": "FloatLiteral",
       "offset": 8955,
       "length": 3,
       "value": "0.0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
       "kind": "IntegerLiteral",
       "offset": 8984,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
       "kind": "FloatLiteral",
       "offset": 9024,
       "length": 3,
       "value": "0.5"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
       "kind": "FloatLiteral",
       "offset": 9030,
       "length": 3,
       "value": "0.5"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
       "kind": "IntegerLiteral",
       "offset": 9040,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
       "kind": "IntegerLiteral",
       "offset": 9080,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/FeatureExtraction.swift",
       "kind": "IntegerLiteral",
       "offset": 9181,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "IntegerLiteral",
       "offset": 87,
       "length": 6,
       "value": "16000"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "IntegerLiteral",
       "offset": 127,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "IntegerLiteral",
       "offset": 174,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 239,
       "length": 5,
       "value": "\"CAT\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 257,
       "length": 5,
       "value": "\"DOG\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 336,
       "length": 6,
       "value": "\"MEOW\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 351,
       "length": 6,
       "value": "\"PURR\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 366,
       "length": 6,
       "value": "\"HISS\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 386,
       "length": 11,
       "value": "\"CATERWAUL\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 414,
       "length": 6,
       "value": "\"BARK\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 428,
       "length": 5,
       "value": "\"YIP\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 442,
       "length": 6,
       "value": "\"HOWL\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 459,
       "length": 9,
       "value": "\"BOW_WOW\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 489,
       "length": 10,
       "value": "\"GROWLING\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 511,
       "length": 9,
       "value": "\"WHIMPER\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 536,
       "length": 14,
       "value": "\"ANIMAL_OTHER\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 741,
       "length": 6,
       "value": "\"POOR\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 756,
       "length": 6,
       "value": "\"FAIR\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 771,
       "length": 6,
       "value": "\"GOOD\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 845,
       "length": 5,
       "value": "\"LOW\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 861,
       "length": 8,
       "value": "\"MEDIUM\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 878,
       "length": 6,
       "value": "\"HIGH\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 952,
       "length": 5,
       "value": "\"LOW\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 968,
       "length": 8,
       "value": "\"MEDIUM\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 985,
       "length": 6,
       "value": "\"HIGH\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 1061,
       "length": 6,
       "value": "\"LOUD\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 1076,
       "length": 6,
       "value": "\"SOFT\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 1153,
       "length": 7,
       "value": "\"SHORT\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 1169,
       "length": 6,
       "value": "\"LONG\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 1253,
       "length": 12,
       "value": "\"CONTINUOUS\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 1282,
       "length": 14,
       "value": "\"INTERMITTENT\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 1366,
       "length": 8,
       "value": "\"STEADY\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 1387,
       "length": 10,
       "value": "\"VARIABLE\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 1467,
       "length": 8,
       "value": "\"BRIGHT\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 1488,
       "length": 11,
       "value": "\"LOW_HEAVY\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 2977,
       "length": 20,
       "value": "\"PET_SOUND_DETECTED\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 3020,
       "length": 14,
       "value": "\"NO_PET_SOUND\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 3064,
       "length": 21,
       "value": "\"POOR_SIGNAL_QUALITY\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 3116,
       "length": 22,
       "value": "\"USING_BUNDLED_CONFIG\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 3169,
       "length": 22,
       "value": "\"USING_APPLIED_CONFIG\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 3224,
       "length": 24,
       "value": "\"STYLE_BINS_PROVISIONAL\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 3321,
       "length": 6,
       "value": "\"FINE\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 3338,
       "length": 8,
       "value": "\"COARSE\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 3358,
       "length": 9,
       "value": "\"UNKNOWN\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 4733,
       "length": 9,
       "value": "\"BUNDLED\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 4754,
       "length": 9,
       "value": "\"APPLIED\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 5322,
       "length": 16,
       "value": "\"FILE_NOT_FOUND\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 5355,
       "length": 16,
       "value": "\"FILE_TOO_LARGE\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 5386,
       "length": 13,
       "value": "\"READ_FAILED\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 5425,
       "length": 16,
       "value": "\"MALFORMED_JSON\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 5463,
       "length": 20,
       "value": "\"UNSUPPORTED_SCHEMA\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 5516,
       "length": 24,
       "value": "\"INVALID_CONFIG_VERSION\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 5567,
       "length": 26,
       "value": "\"INVALID_RELEASE_REVISION\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 5627,
       "length": 26,
       "value": "\"INVALID_CONFIG_FILE_NAME\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 5681,
       "length": 27,
       "value": "\"CONFIG_INTEGRITY_MISMATCH\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 5738,
       "length": 20,
       "value": "\"INCOMPATIBLE_MODEL\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 5788,
       "length": 29,
       "value": "\"INCOMPATIBLE_FEATURE_SCHEMA\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 5847,
       "length": 20,
       "value": "\"INVALID_CLASSIFIER\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 5892,
       "length": 24,
       "value": "\"INVALID_AUDIO_CONTRACT\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 5950,
       "length": 25,
       "value": "\"INVALID_PARAMETER_RANGE\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 6001,
       "length": 25,
       "value": "\"INVALID_PARAMETER_ORDER\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 6535,
       "length": 12,
       "value": "\"SDK_CLOSED\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 6560,
       "length": 11,
       "value": "\"EMPTY_PCM\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 6605,
       "length": 25,
       "value": "\"UNSUPPORTED_SAMPLE_RATE\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 6654,
       "length": 22,
       "value": "\"UNSUPPORTED_CHANNELS\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 6700,
       "length": 15,
       "value": "\"CLIP_TOO_LONG\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 6735,
       "length": 19,
       "value": "\"MODEL_INIT_FAILED\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioModels.swift",
       "kind": "StringLiteral",
       "offset": 6787,
       "length": 24,
       "value": "\"MODEL_INFERENCE_FAILED\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioReporting.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioReporting.swift",
       "kind": "IntegerLiteral",
       "offset": 369,
       "length": 1,
       "value": "5"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioReporting.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioReporting.swift",
       "kind": "IntegerLiteral",
       "offset": 404,
       "length": 3,
       "value": "100"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioReporting.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioReporting.swift",
       "kind": "IntegerLiteral",
       "offset": 442,
       "length": 1,
       "value": "7"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioReporting.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioReporting.swift",
       "kind": "StringLiteral",
       "offset": 1615,
       "length": 39,
       "value": "\"com.inmox.next.sdk.petaudio.reporting\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioReporting.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioReporting.swift",
       "kind": "BooleanLiteral",
       "offset": 1748,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
       "kind": "BooleanLiteral",
       "offset": 277,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
       "kind": "StringLiteral",
       "offset": 2683,
       "length": 58,
       "value": "\"一期 SDK 仅接受 \""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
       "kind": "StringLiteral",
       "offset": 2733,
       "length": 2,
       "value": "\" Hz PCM\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
       "kind": "StringLiteral",
       "offset": 2877,
       "length": 58,
       "value": "\"一期 SDK 仅接受 \""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
       "kind": "StringLiteral",
       "offset": 2923,
       "length": 6,
       "value": "\" 声道 PCM\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
       "kind": "StringLiteral",
       "offset": 3027,
       "length": 18,
       "value": "\"PCM 不能为空\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
       "kind": "IntegerLiteral",
       "offset": 3093,
       "length": 5,
       "value": "1000"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
       "kind": "StringLiteral",
       "offset": 3248,
       "length": 55,
       "value": "\"PCM 不能超过 \""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
       "kind": "StringLiteral",
       "offset": 3299,
       "length": 2,
       "value": "\" ms\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
       "kind": "IntegerLiteral",
       "offset": 3360,
       "length": 6,
       "value": "32768"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
       "kind": "IntegerLiteral",
       "offset": 3603,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
       "kind": "IntegerLiteral",
       "offset": 3647,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
       "kind": "IntegerLiteral",
       "offset": 3696,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
       "kind": "IntegerLiteral",
       "offset": 3729,
       "length": 5,
       "value": "1000"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
       "kind": "IntegerLiteral",
       "offset": 3749,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
       "kind": "IntegerLiteral",
       "offset": 3798,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
       "kind": "IntegerLiteral",
       "offset": 3829,
       "length": 5,
       "value": "1000"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
       "kind": "IntegerLiteral",
       "offset": 5611,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
       "kind": "Array",
       "offset": 5733,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
       "kind": "StringLiteral",
       "offset": 6783,
       "length": 58,
       "value": "\"一期 SDK 仅接受 \""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
       "kind": "StringLiteral",
       "offset": 6833,
       "length": 2,
       "value": "\" Hz PCM\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
       "kind": "StringLiteral",
       "offset": 6977,
       "length": 58,
       "value": "\"一期 SDK 仅接受 \""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
       "kind": "StringLiteral",
       "offset": 7023,
       "length": 6,
       "value": "\" 声道 PCM\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
       "kind": "StringLiteral",
       "offset": 7127,
       "length": 18,
       "value": "\"PCM 不能为空\""
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/PetAudioSDK.swift",
       "kind": "IntegerLiteral",
       "offset": 7193,
       "length": 6,
       "value": "32768"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/YamnetClassifier.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/YamnetClassifier.swift",
       "kind": "IntegerLiteral",
       "offset": 739,
       "length": 6,
       "value": "15600"
     },
     {
-      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.WuNmDfoC0x\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/YamnetClassifier.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/impetaudiosdk-build-XXXX.Rq7iECdI02\/IMPetAudioSDK\/Sources\/IMPetAudioSDK\/Classes\/Internal\/YamnetClassifier.swift",
       "kind": "IntegerLiteral",
       "offset": 788,
       "length": 5,

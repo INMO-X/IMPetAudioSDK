@@ -9,7 +9,7 @@ platform :ios, '15.0'
 use_frameworks! :linkage => :static   # dynamic 也可以
 
 target 'YourApp' do
-  pod 'IMPetAudioSDK', :git => 'https://github.com/INMO-X/IMPetAudioSDK.git', :tag => '0.1.2'
+  pod 'IMPetAudioSDK', :git => 'https://github.com/INMO-X/IMPetAudioSDK.git', :tag => '0.1.5'
 end
 ```
 

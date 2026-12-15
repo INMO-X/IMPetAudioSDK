@@ -21,7 +21,7 @@ platform :ios, '15.0'
 use_frameworks! :linkage => :static
 
 target 'YourApp' do
-  pod 'IMPetAudioSDK', :git => 'https://github.com/INMO-X/IMPetAudioSDK.git', :tag => '0.1.2'
+  pod 'IMPetAudioSDK', :git => 'https://github.com/INMO-X/IMPetAudioSDK.git', :tag => '0.1.5'
 end
 
 post_install do |installer|
@@ -51,7 +51,7 @@ print(result.isPetSound, result.petType as Any, result.meaning.meaningCode)
 
 ## 示例
 
-[Example/](Example/) 用 tag `0.1.2` 创建 SDK、显示模型和配置版本，并分析一段合成音频（预期结果是没有猫狗叫声），验证资源加载和 TFLite 推理。
+[Example/](Example/) 用 tag `0.1.5` 创建 SDK、显示模型和配置版本，并分析一段合成音频（预期结果是没有猫狗叫声），验证资源加载和 TFLite 推理。
 
 ```bash
 cd Example
